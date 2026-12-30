@@ -54,7 +54,7 @@ the skill does not add capabilities to an older CLI or grant cloud access.
 The same skill operates a running project through the installed CLI: deploys,
 Bundle rollout and rollback, native builds and their TestFlight and Google Play
 uploads, build credentials in the config's `secrets` adapter, client API keys,
-Remote Config, and Insights reads.
+Remote Config, and Insights reads and retention pruning.
 
 ```text
 $hot-updater Turn off new_checkout for the Android beta channel with Remote Config.

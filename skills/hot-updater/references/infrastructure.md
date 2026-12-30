@@ -46,8 +46,8 @@ with its available tools. A scaffold is not a deployment.
 4. For setup or upgrade, run the agent command's bootstrap when choices are
    incomplete. Use the discovered provider/build flags to generate the files;
    prefer structured output when available. Current templates cover Cloudflare,
-   Supabase, AWS, Firebase, Vercel, and Azure with Bare, Rock, or Expo app
-   configuration.
+   Supabase, AWS, Firebase, Vercel, and Azure with React Native CLI, Rock, or
+   Expo app configuration.
 5. Read the returned `instructions` (SETUP.md for setup, `upgrades/README.md`
    for an upgrade), `commonInstructions` (COMMON.md), `environment`
    (ENVIRONMENT.md), `manifest` and `deployment` record before applying
