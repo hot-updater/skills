@@ -198,7 +198,8 @@ schemes, signing, and tracking.
 - `native-build delete` removes a build and its artifact; bundles lose their
   patches from it and devices with that build download complete bundles.
   `channel delete` can also delete the native builds that embed the channel.
-- The Console's Native builds page installs and inspects tracked builds.
+- The Console's Native builds and Overview pages install, inspect, summarize,
+  and compare tracked builds.
 
 A build or submission that needs a credential nothing holds fails before it
 builds, except an iOS build missing its App Store Connect key, which starts an
